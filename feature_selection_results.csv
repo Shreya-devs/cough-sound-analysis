@@ -1,0 +1,5 @@
+Features,Threshold,Balanced Accuracy,Healthy Recall,Symptomatic Recall
+40,0.6,55.38,31.5,79.25
+80,0.71,55.12,77.5,32.75
+120,0.67,55.25,60.5,50.0
+168,0.63,54.25,37.5,71.0

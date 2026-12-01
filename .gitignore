@@ -1,0 +1,14 @@
+
+.venv/
+__pycache__/
+*.pyc
+uploads/
+.env
+.DS_Store
+
+# Dataset and generated audio/features
+coughvid_20211012/
+*.webm
+*.wav
+cough_features*.csv
+processed_audio/
